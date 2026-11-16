@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mock GPS Location for App Testing on Android - Wiz Mock GPS</title>
+<meta name="description" content="Set a mock GPS location on Android for app testing. Pick a place on the map, import CSV or Google Sheets, and stop with one tap. No root and no account.">
+<link rel="canonical" href="https://therealwiz007.github.io/wizmockgps-privacy/app/">
+<link rel="alternate" hreflang="en" href="https://therealwiz007.github.io/wizmockgps-privacy/app/">
+<link rel="alternate" hreflang="hi" href="https://therealwiz007.github.io/wizmockgps-privacy/app/hi/">
+<link rel="alternate" hreflang="x-default" href="https://therealwiz007.github.io/wizmockgps-privacy/app/">
+<link rel="icon" href="site/icon-96.png">
+<meta name="theme-color" content="#FFC400">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Wiz Mock GPS: mock location for app testing">
+<meta property="og:description" content="Set a mock GPS location on Android for app testing. Pick a place on the map, import CSV or Google Sheets, and stop with one tap. No root and no account.">
+<meta property="og:url" content="https://therealwiz007.github.io/wizmockgps-privacy/app/">
+<meta property="og:image" content="https://therealwiz007.github.io/wizmockgps-privacy/app/site/og-image.png">
+<meta property="og:locale" content="en_IN">
+<meta property="og:site_name" content="Wiz Labs">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Wiz Mock GPS",
+  "operatingSystem": "Android 8.0 and up",
+  "applicationCategory": "DeveloperApplication",
+  "description": "Set a mock GPS location on Android for app testing. Pick a place on the map, import CSV or Google Sheets, and stop with one tap. No root and no account.",
+  "softwareVersion": "1.3.0",
+  "inLanguage": "en",
+  "url": "https://therealwiz007.github.io/wizmockgps-privacy/app/",
+  "installUrl": "https://play.google.com/store/apps/details?id=com.aashi.mockgps",
+  "image": "https://therealwiz007.github.io/wizmockgps-privacy/app/site/og-image.png",
+  "screenshot": "https://therealwiz007.github.io/wizmockgps-privacy/app/site/shot-1.jpg",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "INR"
+  },
+  "author": {
+    "@type": "Organization",
+    "name": "Wiz Labs",
+    "url": "https://therealwiz007.github.io/"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How do I set a mock location on Android?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Turn on Developer options (Settings > About phone > tap Build number 7 times), then choose Developer options > Select mock location app > Wiz Mock GPS. Open the app, pick a place and tap Start Mock GPS."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do I need root?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Wiz Mock GPS uses Android's built-in mock location setting for developers, so it works on a normal phone without root."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I import test locations from CSV or Google Sheets?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Menu > Import CSV loads a file with Name, Latitude and Longitude columns (comma, semicolon or tab). Menu > Google Sheet takes a shared sheet link and syncs its rows with one tap."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I go back to my real GPS?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Tap Stop in the app or in the notification. The phone returns to its real GPS at once."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I use it for anything?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Wiz Mock GPS uses Android's official mock location (test provider) setting. It does not hide that a mock location is on. Use it for development, testing and demos on your own device. Do not use it to mislead others or to give false attendance or check-in information."
+      }
+    }
+  ]
+}
+</script>
+<style>
+:root{--bg:#F6F6F3;--card:#fff;--line:#E7E6E0;--text:#111113;--muted:#5C5C63;--accent:#FFC400;--ink:#111113}
+@media (prefers-color-scheme:dark){:root{--bg:#0B0D10;--card:#14171C;--line:#262B33;--text:#F4F5F7;--muted:#A3AAB6}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans","Noto Sans Devanagari",sans-serif}
+main{max-width:760px;margin:0 auto;padding:24px 16px 40px}
+header{display:flex;align-items:center;gap:14px}
+header img{width:56px;height:56px;border-radius:14px}
+h1{font-size:1.7rem;line-height:1.2;margin:0;letter-spacing:-.02em}
+.pitch{color:var(--muted);margin:14px 0 18px}
+.play{display:inline-flex;align-items:center;gap:10px;background:var(--ink);color:#fff;text-decoration:none;padding:12px 20px;border-radius:14px;font-weight:600;border:1px solid var(--accent);transition:transform .15s}
+.play:active{transform:scale(.97)}
+.play b{color:var(--accent)}
+.lang{margin-left:12px;color:var(--muted)}
+.shots{display:flex;gap:10px;overflow-x:auto;margin:26px 0 8px;padding-bottom:6px;scroll-snap-type:x mandatory}
+.shots img{width:180px;height:320px;flex:none;border-radius:16px;border:1px solid var(--line);scroll-snap-align:start;background:var(--card)}
+section{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:18px 20px;margin-top:16px}
+h2{font-size:1.15rem;margin:0 0 8px}
+ul{padding-left:20px;margin:0}
+li{margin:4px 0}
+details{border-top:1px solid var(--line);padding:10px 0}
+details:first-of-type{border-top:0}
+summary{cursor:pointer;font-weight:600}
+a{color:inherit}
+footer{max-width:760px;margin:0 auto;padding:0 16px 32px;color:var(--muted);font-size:.85rem}
+@media (prefers-reduced-motion:reduce){.play{transition:none}}
+</style>
+</head>
+<body>
+<main>
+<header>
+  <img src="site/icon-96.png" alt="Wiz Mock GPS icon" width="56" height="56">
+  <h1>Wiz Mock GPS: mock location for app testing</h1>
+</header>
+<p class="pitch">Set a fake GPS location on your Android phone in one tap. Pick a place on the map, tap Start, and every app on the phone sees that location until you tap Stop. Made for developers, QA testers and field teams.</p>
+<a class="play" href="https://play.google.com/store/apps/details?id=com.aashi.mockgps&amp;referrer=utm_source%3Dwizlabs_site%26utm_medium%3Dlanding%26utm_campaign%3DWizMockGPS">Get it on <b>Google Play</b></a>
+<a class="lang" href="hi/" hreflang="hi" lang="hi">हिंदी में पढ़ें</a>
+
+<div class="shots">
+  <img src="site/shot-1.jpg" alt="Wiz Mock GPS live screen: a mock location is running with the radar and timer" width="180" height="320" loading="lazy">
+  <img src="site/shot-2.jpg" alt="Wiz Mock GPS map picker with a pin dropped on the map" width="180" height="320" loading="lazy">
+  <img src="site/shot-3.jpg" alt="Wiz Mock GPS saved list of test places" width="180" height="320" loading="lazy">
+</div>
+
+<section>
+  <h2>What it does</h2>
+  <ul>
+    <li>One-tap mock location from your saved places, with a live radar and timer.</li>
+    <li>Map picker on OpenStreetMap: tap or long-press to drop a pin. No API key, no sign-in.</li>
+    <li>Place search by city, landmark or address.</li>
+    <li>CSV import and export (Name, Latitude, Longitude), including Excel files.</li>
+    <li>Google Sheets sync: pull in your team&#x27;s test locations with one tap.</li>
+    <li>Share a place from Google Maps straight into the app.</li>
+    <li>Optional GPS drift, an auto-stop timer and a Quick Settings tile.</li>
+    <li>A Stop button in the notification returns the phone to its real GPS at once.</li>
+    <li>No root and no account. Saved places stay on your phone.</li>
+  </ul>
+</section>
+
+<section>
+  <h2>Questions</h2>
+  <details><summary>How do I set a mock location on Android?</summary><p>Turn on Developer options (Settings &gt; About phone &gt; tap Build number 7 times), then choose Developer options &gt; Select mock location app &gt; Wiz Mock GPS. Open the app, pick a place and tap Start Mock GPS.</p></details>
+  <details><summary>Do I need root?</summary><p>No. Wiz Mock GPS uses Android&#x27;s built-in mock location setting for developers, so it works on a normal phone without root.</p></details>
+  <details><summary>How do I import test locations from CSV or Google Sheets?</summary><p>Menu &gt; Import CSV loads a file with Name, Latitude and Longitude columns (comma, semicolon or tab). Menu &gt; Google Sheet takes a shared sheet link and syncs its rows with one tap.</p></details>
+  <details><summary>How do I go back to my real GPS?</summary><p>Tap Stop in the app or in the notification. The phone returns to its real GPS at once.</p></details>
+  <details><summary>Can I use it for anything?</summary><p>Wiz Mock GPS uses Android&#x27;s official mock location (test provider) setting. It does not hide that a mock location is on. Use it for development, testing and demos on your own device. Do not use it to mislead others or to give false attendance or check-in information.</p></details>
+</section>
+
+<section>
+  <h2>More from Wiz Labs</h2>
+  <ul>
+    <li><a href="https://therealwiz007.github.io/Wiz-Dip-Charts/">Wiz Dip Charts</a>: tank dip chart calculator for petrol pumps.</li>
+    <li><a href="https://play.google.com/store/apps/details?id=com.wizlabs.fueldensity">Wiz Fuel Density</a>: petrol and diesel density at 15°C.</li>
+  </ul>
+</section>
+</main>
+<footer>
+  <p><a href="../">Privacy policy</a> · Contact: <a href="mailto:blazewizofficial@gmail.com">blazewizofficial@gmail.com</a></p>
+  <p>Wiz Mock GPS is an independent tool by Wiz Labs. Map data © OpenStreetMap contributors. Google Play is a trademark of Google LLC.</p>
+</footer>
+</body>
+</html>

@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="hi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ऐप टेस्टिंग के लिए Mock GPS लोकेशन - Wiz Mock GPS</title>
+<meta name="description" content="Android पर ऐप टेस्टिंग के लिए mock GPS लोकेशन सेट करें। मैप से जगह चुनें, CSV या Google Sheets से इम्पोर्ट करें, एक टैप में बंद करें। बिना रूट, बिना अकाउंट।">
+<link rel="canonical" href="https://therealwiz007.github.io/wizmockgps-privacy/app/hi/">
+<link rel="alternate" hreflang="en" href="https://therealwiz007.github.io/wizmockgps-privacy/app/">
+<link rel="alternate" hreflang="hi" href="https://therealwiz007.github.io/wizmockgps-privacy/app/hi/">
+<link rel="alternate" hreflang="x-default" href="https://therealwiz007.github.io/wizmockgps-privacy/app/">
+<link rel="icon" href="../site/icon-96.png">
+<meta name="theme-color" content="#FFC400">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Wiz Mock GPS: ऐप टेस्टिंग के लिए फेक लोकेशन">
+<meta property="og:description" content="Android पर ऐप टेस्टिंग के लिए mock GPS लोकेशन सेट करें। मैप से जगह चुनें, CSV या Google Sheets से इम्पोर्ट करें, एक टैप में बंद करें। बिना रूट, बिना अकाउंट।">
+<meta property="og:url" content="https://therealwiz007.github.io/wizmockgps-privacy/app/hi/">
+<meta property="og:image" content="https://therealwiz007.github.io/wizmockgps-privacy/app/site/og-image.png">
+<meta property="og:locale" content="hi_IN">
+<meta property="og:site_name" content="Wiz Labs">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Wiz Mock GPS",
+  "operatingSystem": "Android 8.0 and up",
+  "applicationCategory": "DeveloperApplication",
+  "description": "Android पर ऐप टेस्टिंग के लिए mock GPS लोकेशन सेट करें। मैप से जगह चुनें, CSV या Google Sheets से इम्पोर्ट करें, एक टैप में बंद करें। बिना रूट, बिना अकाउंट।",
+  "softwareVersion": "1.3.0",
+  "inLanguage": "hi",
+  "url": "https://therealwiz007.github.io/wizmockgps-privacy/app/hi/",
+  "installUrl": "https://play.google.com/store/apps/details?id=com.aashi.mockgps",
+  "image": "https://therealwiz007.github.io/wizmockgps-privacy/app/site/og-image.png",
+  "screenshot": "https://therealwiz007.github.io/wizmockgps-privacy/app/site/shot-1.jpg",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "INR"
+  },
+  "author": {
+    "@type": "Organization",
+    "name": "Wiz Labs",
+    "url": "https://therealwiz007.github.io/"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Android पर mock location कैसे सेट करें?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Developer options चालू करें (Settings > About phone > Build number पर 7 बार टैप करें), फिर Developer options > Select mock location app > Wiz Mock GPS चुनें। ऐप खोलें, जगह चुनें और Start Mock GPS दबाएँ।"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "क्या रूट चाहिए?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "नहीं। Wiz Mock GPS, Android की अपनी mock location सेटिंग इस्तेमाल करता है, इसलिए यह बिना रूट के आम फ़ोन पर चलता है।"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "CSV से लोकेशन कैसे इम्पोर्ट करें?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Menu > Import CSV से Name, Latitude और Longitude वाली फ़ाइल लोड करें। Google Sheet के लिए Menu > Google Sheet में शेयर की हुई शीट का लिंक डालें।"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "असली GPS पर कैसे लौटें?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "ऐप में या नोटिफ़िकेशन में Stop दबाएँ। फ़ोन तुरंत असली GPS पर लौट आता है।"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "क्या इसे किसी भी काम के लिए इस्तेमाल कर सकते हैं?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Wiz Mock GPS, Android की आधिकारिक mock location सेटिंग इस्तेमाल करता है और यह नहीं छिपाता कि mock location चालू है। इसे अपने डिवाइस पर डेवलपमेंट, टेस्टिंग और डेमो के लिए इस्तेमाल करें। किसी को गुमराह करने या ग़लत हाज़िरी/चेक-इन दर्ज करने के लिए इसका इस्तेमाल न करें।"
+      }
+    }
+  ]
+}
+</script>
+<style>
+:root{--bg:#F6F6F3;--card:#fff;--line:#E7E6E0;--text:#111113;--muted:#5C5C63;--accent:#FFC400;--ink:#111113}
+@media (prefers-color-scheme:dark){:root{--bg:#0B0D10;--card:#14171C;--line:#262B33;--text:#F4F5F7;--muted:#A3AAB6}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans","Noto Sans Devanagari",sans-serif}
+main{max-width:760px;margin:0 auto;padding:24px 16px 40px}
+header{display:flex;align-items:center;gap:14px}
+header img{width:56px;height:56px;border-radius:14px}
+h1{font-size:1.7rem;line-height:1.2;margin:0;letter-spacing:-.02em}
+.pitch{color:var(--muted);margin:14px 0 18px}
+.play{display:inline-flex;align-items:center;gap:10px;background:var(--ink);color:#fff;text-decoration:none;padding:12px 20px;border-radius:14px;font-weight:600;border:1px solid var(--accent);transition:transform .15s}
+.play:active{transform:scale(.97)}
+.play b{color:var(--accent)}
+.lang{margin-left:12px;color:var(--muted)}
+.shots{display:flex;gap:10px;overflow-x:auto;margin:26px 0 8px;padding-bottom:6px;scroll-snap-type:x mandatory}
+.shots img{width:180px;height:320px;flex:none;border-radius:16px;border:1px solid var(--line);scroll-snap-align:start;background:var(--card)}
+section{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:18px 20px;margin-top:16px}
+h2{font-size:1.15rem;margin:0 0 8px}
+ul{padding-left:20px;margin:0}
+li{margin:4px 0}
+details{border-top:1px solid var(--line);padding:10px 0}
+details:first-of-type{border-top:0}
+summary{cursor:pointer;font-weight:600}
+a{color:inherit}
+footer{max-width:760px;margin:0 auto;padding:0 16px 32px;color:var(--muted);font-size:.85rem}
+@media (prefers-reduced-motion:reduce){.play{transition:none}}
+</style>
+</head>
+<body>
+<main>
+<header>
+  <img src="../site/icon-96.png" alt="Wiz Mock GPS icon" width="56" height="56">
+  <h1>Wiz Mock GPS: ऐप टेस्टिंग के लिए mock location</h1>
+</header>
+<p class="pitch">एक टैप में अपने Android फ़ोन पर फेक GPS लोकेशन सेट करें। मैप पर जगह चुनें, Start दबाएँ, और जब तक आप Stop नहीं दबाते, फ़ोन के सभी ऐप वही लोकेशन देखते हैं। डेवलपर, QA टेस्टर और फ़ील्ड टीमों के लिए। (ऐप की भाषा अंग्रेज़ी है।)</p>
+<a class="play" href="https://play.google.com/store/apps/details?id=com.aashi.mockgps&amp;referrer=utm_source%3Dwizlabs_site%26utm_medium%3Dlanding%26utm_campaign%3DWizMockGPS&amp;hl=hi"><b>Google Play</b> पर पाएँ</a>
+<a class="lang" href="../" hreflang="en" lang="en">Read in English</a>
+
+<div class="shots">
+  <img src="../site/shot-1.jpg" alt="Wiz Mock GPS: mock location चालू, रडार और टाइमर के साथ" width="180" height="320" loading="lazy">
+  <img src="../site/shot-2.jpg" alt="Wiz Mock GPS: मैप पर पिन लगाकर जगह चुनें" width="180" height="320" loading="lazy">
+  <img src="../site/shot-3.jpg" alt="Wiz Mock GPS: टेस्ट की सेव की हुई जगहें" width="180" height="320" loading="lazy">
+</div>
+
+<section>
+  <h2>आप क्या कर सकते हैं</h2>
+  <ul>
+    <li>सेव की हुई जगह से एक टैप में mock location, रडार और टाइमर के साथ।</li>
+    <li>OpenStreetMap मैप पर टैप करके पिन लगाएँ। बिना API key, बिना साइन-इन।</li>
+    <li>शहर, लैंडमार्क या पते का नाम लिखकर खोजें।</li>
+    <li>CSV इम्पोर्ट और एक्सपोर्ट (Name, Latitude, Longitude)।</li>
+    <li>Google Sheets सिंक: पूरी टीम की लोकेशन एक टैप में।</li>
+    <li>Google Maps से जगह सीधे ऐप में शेयर करें।</li>
+    <li>नोटिफ़िकेशन के Stop बटन से फ़ोन तुरंत असली GPS पर लौट आता है।</li>
+    <li>बिना रूट, बिना अकाउंट। आपकी जगहें आपके फ़ोन में ही रहती हैं।</li>
+  </ul>
+</section>
+
+<section>
+  <h2>सवाल-जवाब</h2>
+  <details><summary>Android पर mock location कैसे सेट करें?</summary><p>Developer options चालू करें (Settings &gt; About phone &gt; Build number पर 7 बार टैप करें), फिर Developer options &gt; Select mock location app &gt; Wiz Mock GPS चुनें। ऐप खोलें, जगह चुनें और Start Mock GPS दबाएँ।</p></details>
+  <details><summary>क्या रूट चाहिए?</summary><p>नहीं। Wiz Mock GPS, Android की अपनी mock location सेटिंग इस्तेमाल करता है, इसलिए यह बिना रूट के आम फ़ोन पर चलता है।</p></details>
+  <details><summary>CSV से लोकेशन कैसे इम्पोर्ट करें?</summary><p>Menu &gt; Import CSV से Name, Latitude और Longitude वाली फ़ाइल लोड करें। Google Sheet के लिए Menu &gt; Google Sheet में शेयर की हुई शीट का लिंक डालें।</p></details>
+  <details><summary>असली GPS पर कैसे लौटें?</summary><p>ऐप में या नोटिफ़िकेशन में Stop दबाएँ। फ़ोन तुरंत असली GPS पर लौट आता है।</p></details>
+  <details><summary>क्या इसे किसी भी काम के लिए इस्तेमाल कर सकते हैं?</summary><p>Wiz Mock GPS, Android की आधिकारिक mock location सेटिंग इस्तेमाल करता है और यह नहीं छिपाता कि mock location चालू है। इसे अपने डिवाइस पर डेवलपमेंट, टेस्टिंग और डेमो के लिए इस्तेमाल करें। किसी को गुमराह करने या ग़लत हाज़िरी/चेक-इन दर्ज करने के लिए इसका इस्तेमाल न करें।</p></details>
+</section>
+
+<section>
+  <h2>Wiz Labs के और ऐप</h2>
+  <ul>
+    <li><a href="https://therealwiz007.github.io/Wiz-Dip-Charts/hi/">Wiz Dip Charts</a>: पेट्रोल पंप के लिए टैंक डिप चार्ट।</li>
+    <li><a href="https://play.google.com/store/apps/details?id=com.wizlabs.fueldensity&amp;hl=hi">Wiz Fuel Density</a>: पेट्रोल-डीज़ल की 15°C डेंसिटी।</li>
+  </ul>
+</section>
+</main>
+<footer>
+  <p><a href="../../">प्राइवेसी पॉलिसी</a> · संपर्क: <a href="mailto:blazewizofficial@gmail.com">blazewizofficial@gmail.com</a></p>
+  <p>Wiz Mock GPS, Wiz Labs का एक स्वतंत्र टूल है। Map data © OpenStreetMap contributors. Google Play, Google LLC का ट्रेडमार्क है।</p>
+</footer>
+</body>
+</html>
