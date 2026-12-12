@@ -186,7 +186,7 @@
       </span>
       Wiz Mock GPS <small>· Wiz Labs</small>
     </a>
-    <span class="pill">Updated 16 Nov 2026</span>
+    <span class="pill">Updated 12 Dec 2026</span>
   </div>
 </header>
 
@@ -242,7 +242,7 @@
 
       <section id="device">
         <h2><span class="n">02</span>Data on your device</h2>
-        <p>Saved locations and app settings are stored locally on your device. They aren't uploaded to any Wiz Labs server. If Android backup is on for your phone, your saved places, Sheet places and settings are included in your phone's own Google backup, so they come back after a reinstall or on a new phone; that backup is handled by Android and your Google account, and we can't see it. If you uninstall the app or clear its data, the copy on the phone is deleted.</p>
+        <p>Saved locations and app settings are stored locally on your device. They aren't uploaded to any Wiz Labs server. GPX files you choose and the route that is playing are read and kept only on your phone. If Android backup is on for your phone, your saved places, Sheet places and settings are included in your phone's own Google backup, so they come back after a reinstall or on a new phone; that backup is handled by Android and your Google account, and we can't see it. If you uninstall the app or clear its data, the copy on the phone is deleted.</p>
       </section>
 
       <section id="services">
@@ -253,11 +253,13 @@
             <thead><tr><th>Service</th><th>Used for</th></tr></thead>
             <tbody>
               <tr><td>OpenStreetMap</td><td>Map tiles and place search (Nominatim)</td></tr>
+              <tr><td>OpenStreetMap routing (FOSSGIS)</td><td>Road routes only: the start and end point of a "By road" route, to find the road. Asked once before the first use.</td></tr>
               <tr><td>Photon (Komoot)</td><td>Place search suggestions</td></tr>
               <tr><td>Google Sheets</td><td>Optional. Only if you choose to import locations from a sheet link you provide.</td></tr>
             </tbody>
           </table>
         </div>
+        <p><strong>Road routes.</strong> If you choose "By road" when you play a route, the app sends only the start and end coordinates of that route, over HTTPS, to the public OpenStreetMap routing service (routing.openstreetmap.de, run by FOSSGIS) and receives the road path back. No account, device identifier or other place is sent. The service may keep ordinary server logs, such as your IP address. The app asks you before the first such request. Speed changes and stops are calculated on your phone. If you don't want this, use "Two places" (a straight line), a saved list, or a GPX file; those never leave your phone.</p>
         <p>Each of these services has its own privacy policy.</p>
       </section>
 
@@ -273,7 +275,7 @@
 
       <section id="sharing">
         <h2><span class="n">05</span>Sharing &amp; selling</h2>
-        <p>We <strong>don't sell, rent or share</strong> your information with anyone. Apart from the requests to the map and search services above, the app sends no data anywhere.</p>
+        <p>We <strong>don't sell, rent or share</strong> your information with anyone. Apart from the requests to the map, search and road-routing services above, the app sends no data anywhere.</p>
       </section>
 
       <section id="children">
